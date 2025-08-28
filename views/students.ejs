@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Data will be Here</h1>
+    <table border="1">
+       <tr>
+        <td>Title</td>
+        <td>Description</td>
+        <td>Tag</td>
+        <td>Date</td>
+       </tr>
+       <% students.forEach(student=>{ %>
+        <tr>
+        <td><%= student.title %></td>
+        <td><%= student.description %></td>
+        <td><%= student.tag %></td>
+        <td><%= student.date %></td>
+    </tr>
+      <%  })%>
+       
+      
+    </table>
+</body>
+</html>
